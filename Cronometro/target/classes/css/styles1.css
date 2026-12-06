@@ -1,0 +1,49 @@
+/* ===== Fundo da janela ===== */
+.root {
+    -fx-background-color: #1E1E2E;
+}
+
+/* ===== Tempo ===== */
+.label-tempo {
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 54px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #CDD6F4;
+}
+
+.label-tempo.a-correr {
+    -fx-text-fill: #A6E3A1;
+}
+
+/* ===== Botões (base) ===== */
+.botao {
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-pref-width: 105px;
+    -fx-pref-height: 40px;
+    -fx-cursor: hand;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.botao:disabled {
+    -fx-opacity: 0.4;
+}
+
+/* ===== Iniciar (verde) ===== */
+.botao-iniciar          { -fx-background-color: #2E9E5B; }
+.botao-iniciar:hover    { -fx-background-color: #3DBB70; }
+.botao-iniciar:pressed  { -fx-background-color: #247A47; }
+
+/* ===== Parar (vermelho) ===== */
+.botao-parar            { -fx-background-color: #D9534F; }
+.botao-parar:hover      { -fx-background-color: #E8706C; }
+.botao-parar:pressed    { -fx-background-color: #B03F3B; }
+
+/* ===== Reiniciar (cinzento) ===== */
+.botao-reiniciar         { -fx-background-color: #6C7086; }
+.botao-reiniciar:hover   { -fx-background-color: #848AA3; }
+.botao-reiniciar:pressed { -fx-background-color: #565869; }
